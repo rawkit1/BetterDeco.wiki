@@ -8,6 +8,16 @@
 ![Black Lucky Cat](https://github.com/rawkit1/BetterDeco/blob/master/recipes/luckycat_black.png?raw=true)<br><br>
 **Gold Lucky Cat**<br>
 ![Gold Lucky Cat](https://github.com/rawkit1/BetterDeco/blob/master/recipes/luckycat_gold.png?raw=true)<br><br>
+**Trophy Mount**<br>
+![Trophy Mount](https://github.com/rawkit1/BetterDeco/blob/master/recipes/wall_mount.png?raw=true)<br><br>
+**Cow Trophy**<br>
+![Cow Trophy](https://github.com/rawkit1/BetterDeco/blob/master/recipes/trophy_cow.png?raw=true)<br><br>
+**Pig Trophy**<br>
+![Pig Trophy](https://github.com/rawkit1/BetterDeco/blob/master/recipes/trophy_pig.png?raw=true)<br><br>
+**Sheep Trophy**<br>
+![Sheep Trophy](https://github.com/rawkit1/BetterDeco/blob/master/recipes/trophy_sheep.png?raw=true)<br><br>
+**Mailbox**<br>
+![Mailbox](https://github.com/rawkit1/BetterDeco/blob/master/recipes/mailbox_wood.png?raw=true)<br><br>
 ***
 * [Main Page](https://github.com/rawkit1/BetterDeco/wiki/Home)<br>
 * [Resources](https://github.com/rawkit1/BetterDeco/wiki/Resources)<br>
