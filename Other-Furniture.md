@@ -1,0 +1,16 @@
+**Globe**<br>
+![Globe](https://github.com/rawkit1/BetterDeco/blob/master/recipes/globe.png?raw=true)<br><br>
+**Fountain**<br>
+![Fountain](https://github.com/rawkit1/BetterDeco/blob/master/recipes/fountain.png?raw=true)<br><br>
+**White Lucky Cat**<br>
+![White Lucky Cat](https://github.com/rawkit1/BetterDeco/blob/master/recipes/luckycat_white.png?raw=true)<br><br>
+**Black Lucky Cat**<br>
+![Black Lucky Cat](https://github.com/rawkit1/BetterDeco/blob/master/recipes/luckycat_black.png?raw=true)<br><br>
+**Gold Lucky Cat**<br>
+![Gold Lucky Cat](https://github.com/rawkit1/BetterDeco/blob/master/recipes/luckycat_gold.png?raw=true)<br><br>
+***
+* [Main Page](https://github.com/rawkit1/BetterDeco/wiki/Home)<br>
+* [Resources](https://github.com/rawkit1/BetterDeco/wiki/Resources)<br>
+* [Busts and Statuettes](https://github.com/rawkit1/BetterDeco/wiki/Busts-and-Statuettes)<br>
+* [Plushes](https://github.com/rawkit1/BetterDeco/wiki/Plushes)<br>
+* [Other Furniture](https://github.com/rawkit1/BetterDeco/wiki/Other-Furniture)<br>
