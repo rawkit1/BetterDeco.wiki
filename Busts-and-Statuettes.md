@@ -1,4 +1,4 @@
-Most of the busts can be crafted by an item related to the bust being created surrounded by cobblestone:<br><br>
+Most of the busts can be crafted by an item related to the bust being created surrounded by cobblestone:<br>
 **Enwash Bust**<br>
 ![Enwash Bust](https://github.com/rawkit1/BetterDeco/blob/master/recipes/bust_enwash.png?raw=true)<br><br>
 **Notch Bust**<br>
@@ -13,3 +13,8 @@ Most of the busts can be crafted by an item related to the bust being created su
 ![Slime Statuette](https://github.com/rawkit1/BetterDeco/blob/master/recipes/bust_slime.png?raw=true)<br><br>
 **Ghast Statuette**<br>
 ![Ghast Statuette](https://github.com/rawkit1/BetterDeco/blob/master/recipes/bust_ghast.png?raw=true)<br><br>
+***
+* [Main Page](https://github.com/rawkit1/BetterDeco/wiki/Home)<br>
+* [Resources](https://github.com/rawkit1/BetterDeco/wiki/Resources)<br>
+* [Lighting](https://github.com/rawkit1/BetterDeco/wiki/Lighting)<br>
+* [Other Furniture](https://github.com/rawkit1/BetterDeco/wiki/Other-Furniture)<br>
