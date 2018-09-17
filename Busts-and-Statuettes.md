@@ -5,7 +5,7 @@ Most of the busts can be crafted by an item related to the bust being created su
 **Notch Bust**<br>
 ![Notch Bust](https://github.com/rawkit1/BetterDeco/blob/master/recipes/bust_notch.png?raw=true)<br><br>
 **Villager Bust**<br>
-![Villager Bust](https://github.com/rawkit1/BetterDeco/blob/master/recipes/bust_notch.png?raw=true)<br><br>
+![Villager Bust](https://github.com/rawkit1/BetterDeco/blob/master/recipes/bust_villager.png?raw=true)<br><br>
 **Zombie Statuette**<br>
 ![Zombie Statuette](https://github.com/rawkit1/BetterDeco/blob/master/recipes/bust_zombie.png?raw=true)<br><br>
 **Creeper Statuette**<br>
