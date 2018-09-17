@@ -23,4 +23,4 @@
 * [Resources](https://github.com/rawkit1/BetterDeco/wiki/Resources)<br>
 * [Busts and Statuettes](https://github.com/rawkit1/BetterDeco/wiki/Busts-and-Statuettes)<br>
 * [Plushes](https://github.com/rawkit1/BetterDeco/wiki/Plushes)<br>
-* [Other Furniture](https://github.com/rawkit1/BetterDeco/wiki/Other-Furniture)<br>
+* [Lighting](https://github.com/rawkit1/BetterDeco/wiki/Lighting)<br>
