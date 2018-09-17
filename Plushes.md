@@ -12,7 +12,7 @@ Plushes can be crafted with a [sewing kit](https://github.com/rawkit1/BetterDeco
 ![Enderman Plush](https://github.com/rawkit1/BetterDeco/blob/master/recipes/plush_enderman.png?raw=true)<br><br>
 ***
 * [Main Page](https://github.com/rawkit1/BetterDeco/wiki/Home)<br>
-* [Plushes](https://github.com/rawkit1/BetterDeco/wiki/Plushes)<br>
+* [Busts and Statuettes](https://github.com/rawkit1/BetterDeco/wiki/Busts-and-Statuettes)<br>
 * [Resources](https://github.com/rawkit1/BetterDeco/wiki/Resources)<br>
 * [Lighting](https://github.com/rawkit1/BetterDeco/wiki/Lighting)<br>
 * [Other Furniture](https://github.com/rawkit1/BetterDeco/wiki/Other-Furniture)<br>
