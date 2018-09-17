@@ -1,6 +1,5 @@
 Plushes can be crafted with a [sewing kit](https://github.com/rawkit1/BetterDeco/wiki/Resources), any type of wool, and an item related to the plush being crafted.<br>
 ***
-<br>
 **Enwash Plush**<br>
 ![Enwash Plush](https://github.com/rawkit1/BetterDeco/blob/master/recipes/plush_enwash.png?raw=true)<br><br>
 **Beeshroom Plush**<br>
