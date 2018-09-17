@@ -1,4 +1,5 @@
 **Globe**<br>
+Note: in the current release the globe is actually crafted by doing the same shape as the fountain, except instead of redstone/clay you put tinted logs, and instead of water you put dirt.
 ![Globe](https://github.com/rawkit1/BetterDeco/blob/master/recipes/globe.png?raw=true)<br><br>
 **Fountain**<br>
 ![Fountain](https://github.com/rawkit1/BetterDeco/blob/master/recipes/fountain.png?raw=true)<br><br>
