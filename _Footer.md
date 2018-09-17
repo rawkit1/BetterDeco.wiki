@@ -1,0 +1,1 @@
+**Mod release page [here](https://minecraft.curseforge.com/projects/better-deco)**
