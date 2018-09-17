@@ -15,6 +15,7 @@ Most of the busts can be crafted by an item related to the bust being created su
 ![Ghast Statuette](https://github.com/rawkit1/BetterDeco/blob/master/recipes/bust_ghast.png?raw=true)<br><br>
 ***
 * [Main Page](https://github.com/rawkit1/BetterDeco/wiki/Home)<br>
+* [Plushes](https://github.com/rawkit1/BetterDeco/wiki/Plushes)<br>
 * [Resources](https://github.com/rawkit1/BetterDeco/wiki/Resources)<br>
 * [Lighting](https://github.com/rawkit1/BetterDeco/wiki/Lighting)<br>
 * [Other Furniture](https://github.com/rawkit1/BetterDeco/wiki/Other-Furniture)<br>
