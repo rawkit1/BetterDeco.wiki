@@ -3,6 +3,8 @@ Note: in the current release the globe is actually crafted by doing the same sha
 ![Globe](https://github.com/rawkit1/BetterDeco/blob/master/recipes/globe.png?raw=true)<br><br>
 **Fountain**<br>
 ![Fountain](https://github.com/rawkit1/BetterDeco/blob/master/recipes/fountain.png?raw=true)<br><br>
+**Log Deer**<br>
+![Log Deer](https://github.com/rawkit1/BetterDeco/blob/master/recipes/logdeer.png?raw=true)<br><br>
 **White Lucky Cat**<br>
 ![White Lucky Cat](https://github.com/rawkit1/BetterDeco/blob/master/recipes/luckycat_white.png?raw=true)<br><br>
 **Black Lucky Cat**<br>
